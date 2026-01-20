@@ -1,0 +1,298 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+    
+}
+
+.html {
+    
+    font-size: 16px;
+}
+
+body {
+    background-color: #fff;
+}
+
+:root {
+    --skill-ability:7;
+}
+
+.text-white {
+    color: white !important;
+}
+
+.block{
+    display: inline-block ;
+}
+
+.normal-font {
+    font-weight: 400 ;
+    font-size: medium;
+}
+
+.padding {
+    padding: 0.825rem ;
+}
+
+.justify {
+    text-align: justify; 
+}
+
+.margin-bottom {
+    margin-bottom: 1.375rem ;
+}
+
+.margin-list {
+    margin: 0.375rem;
+}
+
+.margin-tittle {
+    margin-block: 1.5rem;
+}
+
+.margin-tittle2 {
+    margin-block: 1rem;
+}
+
+.list-none {
+    list-style: none;
+}
+
+.list-white {
+    list-style: circle;
+}
+
+.list-black {
+ list-style: disc;
+}
+
+.ul-left {
+    margin-left: 3.125rem !important;
+}
+
+.ul-project {
+    margin-top: .6875rem;
+}
+.mid {
+    text-align: center;
+}
+
+.tittle-size {
+    font-size: 1.4375rem;
+}
+
+.tittle-size-2 {
+    font-size: 1.375rem;
+}
+
+.tittle-size3 {
+    font-size: 1.1875rem;
+}
+
+.justify {
+    text-align: justify; }
+
+.big {
+    text-transform: uppercase;
+}
+
+.bold {
+    font-weight: 800;
+}
+
+.icon-distance {
+    margin-right: 1rem;
+}
+
+
+/* tittle */
+#header {
+    text-align: center;
+    background-color: black;
+    height:25% vh;
+}
+
+#header h1 {
+    padding: 20px 0;
+    font-size: 4.875rem;
+}
+
+/* main */
+#main {
+    width:800px;
+    display : flex;
+    margin: auto;
+
+}
+
+/* content 1 */
+#main .content-1 {
+    flex-grow :1;   
+    width:25%;
+    background-color: #3D4127;
+    
+}
+
+.content-1-introduce {
+    margin-top: -0.825rem;
+    margin-left: -0.825rem;
+    margin-right: -0.825rem;
+    padding-bottom: 0.625rem;
+}
+
+.content-1-introduce div {
+    background-color:#636B2F;
+    padding-bottom: 0.625rem;
+
+}
+ 
+.content-1-introduce img+p {
+    font-size: 1.6875rem;
+} 
+.content-1-introduce p+p {
+    padding-top: 0.625rem;
+        font-size: 1.125rem;
+}
+
+
+
+
+
+.content-1-introduce img {
+    width: 100%;
+    border-radius: 50%;
+
+}
+
+.content-1-skill .skill-bar {
+    height:12px;
+    display:flex;
+    margin-inline: -0.375rem;
+}
+
+.skill-bar div:first-child {
+    
+    background-color: #A5C956;
+    flex-grow: var(--skill-ability);
+}
+
+.skill-bar div:last-child {
+   
+    background-color: #fff;
+    flex-grow: calc(10 - var(--skill-ability));
+}
+
+.content-1-interests li {
+    padding-left: 1.25rem;
+}
+
+/* content 2 */
+#main .content-2 {
+    flex-grow :2;   
+    width:58%;
+ 
+}
+
+.edu-1 {
+    display: flex;
+    justify-content: space-between;
+
+} 
+
+
+.content-2-education ul {
+    margin-left: 1.375rem;
+}
+
+.content-2-experience>ul,
+.content-2-references>ul {
+    margin-left: 1.375rem;
+}
+
+span +span {
+    margin-left: 1.125rem;
+}
+
+
+/*  test */
+ .fa-snowflake {
+    animation : snow-road 20s ease-in-out infinite;
+    
+ }
+
+@keyframes snow-road {
+    from {
+        opacity:0.5;
+        transform: translateY(-100vh);
+    }
+    to {
+        opacity:0.5;
+        transform: translateY(0);
+    }
+}
+
+/* CSS */
+.snowfall {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+.snowflake {
+    position: absolute;
+    font-size: 30px;
+    color: white;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        top: -50px;
+        opacity: 1;
+    }
+
+    100% {
+        top: 100vh;
+        opacity: 0.5;
+    }
+}
+
+/* Stagger each snowflake */
+.snowflake:nth-child(1) {
+    left: 10%;
+    animation-duration: 10s;
+    animation-delay: 0s;
+}
+
+.snowflake:nth-child(2) {
+    left: 20%;
+    animation-duration: 12s;
+    animation-delay: 2s;
+}
+
+.snowflake:nth-child(3) {
+    left: 40%;
+    animation-duration: 14s;
+    animation-delay: 4s;
+}
+
+.snowflake:nth-child(4) {
+    left: 60%;
+    animation-duration: 11s;
+    animation-delay: 1s;
+}
+
+.snowflake:nth-child(5) {
+    left: 80%;
+    animation-duration: 13s;
+    animation-delay: 3s;
+}
+
+
+
+

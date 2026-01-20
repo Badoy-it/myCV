@@ -1,0 +1,30 @@
+@media (max-width:1023px) {
+
+    
+    #main {
+        width:100%;
+        max-width:800px;
+
+    }
+    .fix-email {
+        overflow-wrap: break-word;
+    }
+    #main .content-1,
+    #main .content-2 {
+            flex-shrink: 1;
+            min-width: 0;
+    }
+
+    }
+@media (max-width:740px) {
+
+    * {
+            overflow: scroll;
+        }
+
+
+    .tittle-size-2 {
+            padding-inline: 1.25rem;
+        }
+    
+}
